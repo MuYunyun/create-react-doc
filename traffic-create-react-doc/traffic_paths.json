@@ -2,12 +2,24 @@
   {
     "path": "/MuYunyun/create-react-doc",
     "title": "Overview",
-    "count": 4,
-    "uniques": 4
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/MuYunyun/create-react-doc/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/MuYunyun/create-react-doc/commit/05d7e5e3598ffcf656c55518320fd2b4373a6dd9",
     "title": "/commit/05d7e5e3598ffcf656c55518320fd2b4373a6dd9",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/MuYunyun/create-react-doc/commit/0f904f216bedd7c25205d491cd370e9b80bd51f8",
+    "title": "/commit/0f904f216bedd7c25205d491cd370e9b80bd51f8",
     "count": 2,
     "uniques": 2
   },
@@ -36,12 +48,6 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/create-react-doc/issues",
-    "title": "/issues",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/MuYunyun/create-react-doc/issues/103",
     "title": "/issues/103",
     "count": 2,
@@ -50,12 +56,6 @@
   {
     "path": "/MuYunyun/create-react-doc/pull/35",
     "title": "/pull/35",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/create-react-doc/pull/427",
-    "title": "/pull/427",
     "count": 2,
     "uniques": 2
   }
