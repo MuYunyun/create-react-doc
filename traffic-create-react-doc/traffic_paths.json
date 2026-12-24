@@ -1,13 +1,13 @@
 [
   {
-    "path": "/MuYunyun/create-react-doc",
-    "title": "Overview",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/MuYunyun/create-react-doc/issues",
     "title": "/issues",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/MuYunyun/create-react-doc",
+    "title": "Overview",
     "count": 3,
     "uniques": 3
   },
@@ -54,8 +54,8 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/create-react-doc/pull/35",
-    "title": "/pull/35",
+    "path": "/MuYunyun/create-react-doc/issues/205",
+    "title": "/issues/205",
     "count": 2,
     "uniques": 2
   }
